@@ -1,4 +1,5 @@
 # llm-chat
+<<<<<<< HEAD
 
 This template should help get you started developing with Vue 3 in Vite.
 
@@ -48,3 +49,6 @@ pnpm test:unit
 ```sh
 pnpm lint
 ```
+=======
+一个llm对话框组件
+>>>>>>> 4f9b8dc2aad565dba10dae671cc35d356aaa896e
